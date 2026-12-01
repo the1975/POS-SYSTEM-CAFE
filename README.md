@@ -1,4 +1,4 @@
-# Monster Café
+# Monster Café POS
 
 Sistem QR self-ordering + POS untuk kafe/UMKM. React + FastAPI + PostgreSQL (modular monolith).
 
